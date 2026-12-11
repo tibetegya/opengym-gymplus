@@ -1,3 +1,8 @@
+> **Modified version.** This is *opengym-gymplus*, a modified version of openGym v1.4.6
+> (`97f0c91925106f505838e22e7cdc9ce49a323deb`), changed on 2026-12-11. Gym visual exercise media
+> and store screenshots are removed, and a catalogue service is added under `gymplus/`. See
+> [GYMPLUS.md](GYMPLUS.md). Upstream: https://github.com/DuarteSantos8/openGym. Licence: AGPL-3.0.
+
 <div align="center">
 
 <p>
